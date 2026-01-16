@@ -68,4 +68,4 @@ A no-code / low-code platform to visually build and execute AI-powered workflows
 
 ## 👨‍💻 Author
 
-**Lokendra Singh**
+**Sumit Samadhiya**
